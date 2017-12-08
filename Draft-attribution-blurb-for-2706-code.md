@@ -18,4 +18,4 @@ We should also add a legally-binding open source license to our code. Github has
 
 Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
 
-[MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code, and unlike the more restrictive licenses, they are not required to publish any changes they make. (I would worry that some team gets in legal trouble for using our code without publishing it).
+[MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code and basically use it in any way they like. The more restrictive licenses also require than anyone taking and modifying our code also publish their changes under an open source license. (I worry for FRC that some team gets in legal trouble for using our code without publishing their changes).
