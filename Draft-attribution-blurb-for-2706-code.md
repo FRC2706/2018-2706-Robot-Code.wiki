@@ -6,7 +6,7 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 
 > This code was written for the FIRST Robotics Competition by Team 2706: Merge Robotics.
 >
-> We release our software under the \<pick a license\> in the hopes that other teams use and/or modify our software.
+> We release our software under the Apache 2.0 license in the hopes that other teams use and/or modify our software.
 >
 > Our one request is that if you do find our code helpful, please send us an email at frc2706@owcrobots.ca letting us know. We love to hear when we've helped somebody, and we'd like to be able to measure our impact on the community. 
 >
@@ -23,3 +23,5 @@ We should also add a legally-binding open source license to our code, basically 
 Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
 
 [MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code and basically use it in any way they like. The more restrictive licenses also require than anyone taking and modifying our code also publish their changes under an open source license. (I worry for FRC that some team gets in legal trouble for using our code without publishing their changes).
+
+[MikeO] The discussion on Discord seemed to favour Apache 2.0 (George and Finlay, so let's go with that).
