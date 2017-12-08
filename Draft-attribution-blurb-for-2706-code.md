@@ -8,7 +8,9 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 >
 > We release our software under the \<pick a license\> in the hopes that other teams use and/or modify our software.
 >
-> Our one request is that if you do find our code helpful, please send us an email at frc2706@owcrobots.ca letting us know. We love to hear when we've helped somebody, and we'd like to be able to measure our impact on the community. Thanks, and enjoy!
+> Our one request is that if you do find our code helpful, please send us an email at frc2706@owcrobots.ca letting us know. We love to hear when we've helped somebody, and we'd like to be able to measure our impact on the community. 
+>
+> Thanks, and enjoy!
 
 
 
@@ -16,7 +18,7 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 ***
 ### Open Source License
 
-We should also add a legally-binding open source license to our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
+We should also add a legally-binding open source license to our code, basically giving people the legal right to use and/or modify our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
 
 Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
 
