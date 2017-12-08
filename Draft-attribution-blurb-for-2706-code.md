@@ -2,7 +2,7 @@ From KevinL (over Discord):
 
 > I would like to add some boilerplate to our code, asking that we be attributed if other teams use code that we've written. Would love to know if any of that stuff is being used by anyone else.
 
-Here is a working draft of this blurb, eventually to be put at the top of each repo's main readme.md:
+Here is a working draft of this blurb, eventually to be put at the top of each repo's main **readme.md**:
 
 > This code was written for the FIRST Robotics Competition by Team 2706: Merge Robotics.
 >
@@ -16,6 +16,6 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 
 We should also add a legally-binding open source license to our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
 
-Here is a guide to adding a license to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
+Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
 
 [MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code, and unlike the more restrictive licenses, they are not required to publish any changes they make. (I would worry that some team gets in legal trouble for using our code without publishing it).
