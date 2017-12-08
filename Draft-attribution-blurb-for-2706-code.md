@@ -12,7 +12,7 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 
 
 ***
-# Open Source License
+### Open Source License
 
 We should also add a legally-binding open source license to our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
 
