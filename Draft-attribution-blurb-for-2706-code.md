@@ -9,3 +9,12 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 > We release all our software under the <pick a license> in the hopes that other teams use and / or modify our software.
 >
 > Our one request is that you do find our code helpful, please send us an email at frc2706@owcrobots.ca letting us know. We love to hear when we've helped somebody, and measuring our impact in the community is good for our Chairman's and grant applications. Thanks, and enjoy!
+
+
+***
+
+We should also add a legally-binding open source license to our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
+
+Here is a guide to adding a license to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
+
+[MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code, and unlike the more restrictive licenses, they are not required to publish any changes they make. (I would worry that some team gets in legal trouble for using our code without publishing it).
