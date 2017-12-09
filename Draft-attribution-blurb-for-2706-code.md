@@ -22,6 +22,10 @@ We should also add a legally-binding open source license to our code, basically 
 
 Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
 
+Justin chose to go with the MIT license.
+
+#### Discussion:
+
 [MikeO] I propose the MIT license. It's the "least restrictive" in the sense that anyone is free to use or modify our code and basically use it in any way they like. The more restrictive licenses also require than anyone taking and modifying our code also publish their changes under an open source license. (I worry for FRC that some team gets in legal trouble for using our code without publishing their changes).
 
-[MikeO] The discussion on Discord seemed to favour Apache 2.0 (George and Finlay, so let's go with that).
+[MikeO] The discussion on Discord seemed to favour Apache 2.0 (George and Finlay, since that's what most companies use because it has Trademark protection that MIT does not).
