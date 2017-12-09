@@ -4,8 +4,6 @@ From KevinL (over Discord):
 
 Here is a working draft of this blurb, eventually to be put at the top of each repo's main **readme.md**:
 
-    # MCMergeManager
-
     ## Attribution and license
 
     An Android app to make scouting FRC matches entirely digital and make paper scouting a think of the past! This code was written for the FIRST Robotics Competition by Team 2706: Merge Robotics.
