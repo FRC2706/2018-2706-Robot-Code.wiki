@@ -1,3 +1,5 @@
+## Attribution blurb
+
 A variation of this should be added to the `readme.md` of each repo.
 
     ## Attribution and license
@@ -13,6 +15,13 @@ A variation of this should be added to the `readme.md` of each repo.
     Team contact: frc2706@owcrobots.ca
 
 
+## Open Source License
+
+We chose to go with the MIT license for all team-owned repos.
+
+Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
+
+(If you're curious about other licenses, Github has put together a site comparing the different available licenses. https://choosealicense.com/licenses/)
 
 ## History and Discussion
 
@@ -20,14 +29,6 @@ From KevinL (over Discord):
 
 > I would like to add some boilerplate to our code, asking that we be attributed if other teams use code that we've written. Would love to know if any of that stuff is being used by anyone else.
 
-***
-### Open Source License
-
-We should also add a legally-binding open source license to our code, basically giving people the legal right to use and/or modify our code. Github has put together a site comparing the different licenses. https://choosealicense.com/licenses/
-
-Here is a guide to adding a license file to your github project: https://help.github.com/articles/adding-a-license-to-a-repository/
-
-Justin chose to go with the MIT license.
 
 #### Discussion:
 
