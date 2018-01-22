@@ -1,8 +1,4 @@
-From KevinL (over Discord):
-
-> I would like to add some boilerplate to our code, asking that we be attributed if other teams use code that we've written. Would love to know if any of that stuff is being used by anyone else.
-
-Here is a working draft of this blurb, eventually to be put at the top of each repo's main **readme.md**:
+A variation of this should be added to the `readme.md` of each repo.
 
     ## Attribution and license
 
@@ -14,11 +10,15 @@ Here is a working draft of this blurb, eventually to be put at the top of each r
 
     Thanks, and enjoy!
 
-    Team contact: frc2706@owcrobots.ca, Supervising mentor: [Mike Ounsworth](https://github.com/ounsworth)
+    Team contact: frc2706@owcrobots.ca
 
 
 
+## History and Discussion
 
+From KevinL (over Discord):
+
+> I would like to add some boilerplate to our code, asking that we be attributed if other teams use code that we've written. Would love to know if any of that stuff is being used by anyone else.
 
 ***
 ### Open Source License
